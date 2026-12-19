@@ -14,6 +14,11 @@
 
 </div>
 
+> **English:** Radar is a native macOS app that watches the GitHub repositories you care about, notifies you when a new release ships, and downloads DMG assets right inside the app. No more manually checking release pages.
+>
+> 📱 Looking for the iPhone version? See [Radar-ios](https://github.com/zrtnb6/Radar-ios) — the iOS companion that watches for IPA releases and downloads them for sideloading.
+
+
 ---
 
 ## 目录
