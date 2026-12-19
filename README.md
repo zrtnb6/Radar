@@ -60,6 +60,14 @@
 
 从 [Releases](https://github.com/zrtnb6/Radar/releases) 或仓库内 [`dist/Radar-1.2.0.dmg`](dist/Radar-1.2.0.dmg) 下载（Universal `x86_64` / `arm64`，macOS 14.0+）。
 
+**推荐：用 Homebrew 安装**（之后 `brew upgrade` 即可更新）：
+
+```bash
+brew install --cask zrtnb6/tap/radar
+```
+
+手动下载：
+
 1. 双击 DMG 挂载，把 `Radar.app` 拖入 `Applications`。
 2. **首次打开**：应用使用本地 ad-hoc 签名、未做 Developer ID 签名与公证，Gatekeeper 会拦截。在 Finder 中右键点击 App → 「打开」→ 再点「打开」；或在「系统设置 → 隐私与安全性」中点「仍要打开」。
 3. **升级安装**：先退出应用，将新版拖入 `Applications` 并选择「替换」；已添加的仓库、Token 与设置都保留在本地。
