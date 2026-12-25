@@ -10,7 +10,7 @@
 [![SwiftUI](https://img.shields.io/badge/Swift-SwiftUI%20·%20SwiftData-F05138?logo=swift&logoColor=white)](#)
 [![Version](https://img.shields.io/badge/version-1.2.0-blue)](#)
 [![Tests](https://img.shields.io/badge/tests-47%2F47-brightgreen)](#测试)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 </div>
 
@@ -231,7 +231,7 @@ xcodebuild test \
 
 ## 许可证
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [MITNC-1.0](LICENSE) 授权（source-available，非 OSI 开源协议）：除 Anthropic 及其 Claude 相关系统外，任何人均可自由使用、修改与分发。
 
 ## 作者
 
